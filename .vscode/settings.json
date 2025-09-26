@@ -1,0 +1,12 @@
+{
+    "python.analysis.extraPaths": [
+        "/home/mugugu/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages",
+        "/home/mugugu/dev_ws/install/xarm_custom_nodes/lib/python3.10/site-packages",
+        "/home/mugugu/dev_ws/install/xarm7_voice_command_api/lib/python3.10/site-packages",
+        "/home/mugugu/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "ros.distro": "humble",
+    "github.copilot.chat.codeGeneration.useInstructionFiles": true
+}

@@ -1,0 +1,31 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/mugugu/dev_ws/install/moveit_nodes_pkg/include/**",
+        "/home/mugugu/dev_ws/install/xarm_msgs/include/**",
+        "/home/mugugu/dev_ws/install/realsense_gazebo_plugin/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/mugugu/dev_ws/src/xarm_ros2/moveit_nodes_pkg/include/**",
+        "/home/mugugu/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin/include/**",
+        "/home/mugugu/dev_ws/src/xarm_ros2/xarm7_hybrid_state_machine/include/**",
+        "/home/mugugu/dev_ws/src/xarm_ros2/xarm_api/include/**",
+        "/home/mugugu/dev_ws/src/xarm_ros2/xarm_controller/include/**",
+        "/home/mugugu/dev_ws/src/xarm_ros2/xarm_gazebo/include/**",
+        "/home/mugugu/dev_ws/src/xarm_ros2/xarm_moveit_servo/include/**",
+        "/home/mugugu/dev_ws/src/xarm_ros2/xarm_planner/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
